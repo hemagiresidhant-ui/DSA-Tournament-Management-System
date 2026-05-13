@@ -1,0 +1,78 @@
+Team Name : COEP
+Number of team members : 2
+Name : Siddhant Hemagire
+Year : SY
+Age : 20
+Kit Number : 11
+-------------------------
+Name : Arsh Barde
+Year : SY
+Age : 20
+Kit Number : 7
+-------------------------
+*************************
+
+Team Name : PICT
+Number of team members : 3
+Name : Aayush
+Year : TY
+Age : 21
+Kit Number : 1
+-------------------------
+Name : Vaibhav
+Year : TY
+Age : 21
+Kit Number : 12
+-------------------------
+Name : Tanmay
+Year : SY
+Age : 19
+Kit Number : 12
+-------------------------
+*************************
+
+Team Name : VIT
+Number of team members : 1
+Name : Aayush
+Year : SY
+Age : 19
+Kit Number : 11
+-------------------------
+*************************
+
+Team Name : AIT
+Number of team members : 1
+Name : XYZ
+Year : SY
+Age : 19
+Kit Number : 11
+-------------------------
+*************************
+
+Team Name : PCCOE
+Number of team members : 1
+Name : Siddhant
+Year : SY
+Age : 19
+Kit Number : 11
+-------------------------
+*************************
+
+Team Name : MMCOE
+Number of team members : 1
+Name : Arsh
+Year : SY
+Age : 19
+Kit Number : 11
+-------------------------
+*************************
+
+Team Name : COEP Pune
+Number of team members : 1
+Name : Samir
+Year : SY
+Age : 11
+Kit Number : 12
+-------------------------
+*************************
+

@@ -1,0 +1,28 @@
+Team Name : PICT
+Number of team members : 2
+Name : siddhant
+Year : SY
+Age : 18
+Kit Number : 11
+-------------------------
+Name : paras patil
+Year : SY
+Age : 20
+Kit Number : 12
+-------------------------
+*************************
+
+Team Name : COEP
+Number of team members : 2
+Name : arin 
+Year : SY
+Age : 19
+Kit Number : 1
+-------------------------
+Name : abhi
+Year : TY
+Age : 21
+Kit Number : 123
+-------------------------
+*************************
+
